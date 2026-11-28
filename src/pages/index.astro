@@ -198,7 +198,7 @@ const posts = (await getCollection('blog', ({ data }) => !data.draft))
           throw new Error(data.message ?? 'Failed');
         }
       } catch {
-        status.textContent = 'Something went wrong sending your message. Please email info@tayloredai.com directly.';
+        status.textContent = 'Something went wrong sending your message. Please email contact@tayloredai.com directly.';
         status.className = 'form-status err';
       }
       status.hidden = false;
