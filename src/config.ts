@@ -11,5 +11,5 @@ export const FORM_KEY = (import.meta.env.PUBLIC_WEB3FORMS_KEY as string | undefi
 export const SITE = {
   name: 'Taylored AI',
   url: 'https://tayloredai.com',
-  email: 'info@tayloredai.com',
+  email: 'contact@tayloredai.com',
 };
