@@ -1,8 +1,8 @@
 // ============ Site-wide settings ============
 // Change your booking page or form key here — every page picks it up.
 
-// Your Microsoft Bookings public page URL (Bookings > your calendar > Copy link)
-export const BOOKING_URL = 'https://outlook.office.com/bookwithme/';
+// Your Calendly public page URL
+export const BOOKING_URL = 'https://calendly.com/david-btaylor';
 
 // Web3Forms access key (free): https://web3forms.com — enter email, they send a key.
 // Put it in a .env file as PUBLIC_WEB3FORMS_KEY=... (see .env.example)
