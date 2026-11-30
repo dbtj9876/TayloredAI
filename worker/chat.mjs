@@ -1,7 +1,7 @@
 import { SYSTEM_PROMPT } from '../src/chat-prompt.mjs';
 
 export const CHAT_PATH = '/api/chat';
-export const DEFAULT_MODEL = '@cf/meta/llama-3.1-8b-instruct';
+export const DEFAULT_MODEL = '@cf/meta/llama-3.3-70b-instruct-fp8-fast';
 
 // Limits. Tune these here.
 export const MAX_BODY_BYTES = 16 * 1024;   // request size

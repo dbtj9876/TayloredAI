@@ -44,7 +44,7 @@ test('streams server-sent events with the system prompt first', async () => {
   assert.match(res.headers.get('Content-Type'), /text\/event-stream/);
   assert.match(await res.text(), /"response":"Hello"/);
   const { input, model } = e.calls[0];
-  assert.equal(model, '@cf/meta/llama-3.1-8b-instruct');
+  assert.equal(model, '@cf/meta/llama-3.3-70b-instruct-fp8-fast');
   assert.equal(input.stream, true);
   assert.equal(input.messages[0].role, 'system');
   assert.match(input.messages[0].content, /Taylored AI/);
