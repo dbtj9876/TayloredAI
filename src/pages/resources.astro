@@ -26,7 +26,7 @@ import { FORM_KEY } from '../config';
             <button class="btn btn-primary" type="submit" style="padding:10px 18px;font-size:0.88rem">Get the checklist</button>
           </form>
           <p class="form-status" data-status hidden></p>
-          <p class="gate-note hidden" data-dl><a class="read" href="./downloads/ai-readiness-checklist.pdf" download>Download: SMB AI Readiness Checklist (PDF) →</a></p>
+          <p class="gate-note hidden" data-dl><a class="read" href="../downloads/ai-readiness-checklist.pdf" download>Download: SMB AI Readiness Checklist (PDF) →</a></p>
         </div>
       </div>
     </div>
@@ -60,7 +60,7 @@ import { FORM_KEY } from '../config';
         if (data.success) {
           status.textContent = 'Almost there — your download link is below.';
           status.className = 'form-status ok';
-          form.classList.add('hidden');
+          form.style.display = 'none';
           dl.classList.remove('hidden');
         } else throw new Error();
       } catch {
