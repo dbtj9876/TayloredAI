@@ -1,4 +1,5 @@
 import { ASSESSMENT_VERSION, scoreAssessment, validAnswers } from '../src/assessment.mjs';
+import { CHAT_PATH, handleChat } from './chat.mjs';
 import { DIAGNOSTIC_VERSION, makeBrief, validProfile } from '../src/diagnostic.mjs';
 
 const PATH = '/api/assessment';
@@ -103,6 +104,9 @@ export default {
     }
     if (url.pathname === DIAGNOSTIC_PATH || url.pathname === `${DIAGNOSTIC_PATH}/`) {
       return archiveAssessment(request, env, url, true);
+    }
+    if (url.pathname === CHAT_PATH || url.pathname === `${CHAT_PATH}/`) {
+      return handleChat(request, env, url);
     }
     return env.ASSETS.fetch(request);
   },

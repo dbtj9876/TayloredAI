@@ -6,12 +6,30 @@
     "directory": "./dist",
     "binding": "ASSETS",
     "not_found_handling": "404-page",
-    "run_worker_first": ["/api/assessment", "/api/assessment/", "/api/diagnostic", "/api/diagnostic/"]
+    "run_worker_first": [
+      "/api/assessment", "/api/assessment/",
+      "/api/diagnostic", "/api/diagnostic/",
+      "/api/chat", "/api/chat/"
+    ]
+  },
+  // Workers AI binding for the site chat assistant (env.AI).
+  "ai": { "binding": "AI" },
+  "vars": {
+    // Swap the chat model here without code changes.
+    "CHAT_MODEL": "@cf/meta/llama-3.1-8b-instruct"
   },
   "kv_namespaces": [{ "binding": "ASSESSMENT_ARCHIVE" }],
-  "ratelimits": [{
-    "name": "ASSESSMENT_RATE",
-    "namespace_id": "29751081",
-    "simple": { "limit": 12, "period": 60 }
-  }]
+  "ratelimits": [
+    {
+      "name": "ASSESSMENT_RATE",
+      "namespace_id": "29751081",
+      "simple": { "limit": 12, "period": 60 }
+    },
+    {
+      // Chat: 10 messages per minute per visitor IP.
+      "name": "CHAT_RATE",
+      "namespace_id": "29751082",
+      "simple": { "limit": 10, "period": 60 }
+    }
+  ]
 }
