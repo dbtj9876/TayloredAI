@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import { BOOKING_URL, FORM_KEY } from '../config';
 import { services } from '../data/services';
 import { getCollection } from 'astro:content';
+import ChatWidget from '../components/ChatWidget.astro';
 
 const posts = (await getCollection('blog', ({ data }) => !data.draft))
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
@@ -168,6 +169,7 @@ const posts = (await getCollection('blog', ({ data }) => !data.draft))
       </form>
     </div>
   </section>
+  <ChatWidget />
 </Base>
 
 <script>
