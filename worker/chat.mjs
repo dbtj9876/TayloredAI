@@ -97,6 +97,7 @@ export async function handleChat(request, env, url) {
     const history = prepareHistory(body?.messages);
     if (!history) return json({ error: 'messages' }, 400);
 
+    if (!env.AI) throw new Error('AI binding missing');
     const stream = await env.AI.run(env.CHAT_MODEL || DEFAULT_MODEL, {
       messages: [{ role: 'system', content: SYSTEM_PROMPT }, ...history],
       stream: true,
@@ -112,9 +113,10 @@ export async function handleChat(request, env, url) {
         'X-Accel-Buffering': 'no',
       },
     });
-  } catch {
-    // Do not send conversation text or provider errors to logs or the browser.
-    console.error('Chat unavailable');
+  } catch (err) {
+    // Log only the error type and a short message (never the conversation) so failures can be
+    // diagnosed in Cloudflare Workers Logs. Nothing is returned to the browser.
+    console.error('Chat unavailable:', err?.name, String(err?.message ?? err).slice(0, 300));
     return json({ error: 'unavailable' }, 503);
   }
 }
