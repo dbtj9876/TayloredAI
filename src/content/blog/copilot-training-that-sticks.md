@@ -2,7 +2,7 @@
 title: 'When Copilot Training Doesn’t Stick'
 description: 'A field lesson on turning a one-off Microsoft Copilot training session into repeat use through role-based practice, coaching, and follow-up.'
 pubDate: 2026-11-20
-tags: ['Copilot', 'Education', 'Adoption']
+tags: ['Copilot', 'Training', 'Adoption']
 draft: false
 ---
 
@@ -20,4 +20,4 @@ That’s the distinction worth planning for. A training session can introduce Co
 
 Attendance tells you who showed up. A better first check is whether people used Copilot again on the task they practiced, whether the draft was useful after review, and what would stop them from using it next time. Even a short check-in with the pilot group can tell you what to teach next.
 
-If you’ve already held a Copilot session and little changed, don’t start by booking the same class again. Pick one workflow, give people a chance to practice it, and check back after they’ve tried it on their own. Our [AI Education service](../../services/education/) is built around that kind of hands-on practice and follow-up.
+If you’ve already held a Copilot session and little changed, don’t start by booking the same class again. Pick one workflow, give people a chance to practice it, and check back after they’ve tried it on their own. Our [AI Training & Adoption service](../../services/education/) is built around that kind of hands-on practice and follow-up.
