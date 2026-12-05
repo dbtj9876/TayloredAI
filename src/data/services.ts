@@ -40,7 +40,7 @@ export const services: Service[] = [
       {
         heading: 'Why it matters for SMBs',
         body:
-          'Enterprise governance is built for enterprises — committees, review boards, quarterly audits. You need the same protection at a tenth of the weight. That is exactly what we build: right-sized governance that a 10–200 person company can run without hiring a compliance officer.',
+          'Enterprise governance is built for enterprises — committees, review boards, quarterly audits. You need the same protection at a tenth of the weight. That is exactly what we build: right-sized governance that a 25–100 person company can run without hiring a compliance officer.',
       },
     ],
     deliverables: [
@@ -79,8 +79,8 @@ export const services: Service[] = [
         ],
       },
       {
-        heading: 'What it looks like in practice',
-        body: 'A 12-person equipment rental company had a dispatcher copying details from emails into their booking system 40 times a day. An agent now drafts the entry from the email; the dispatcher confirms in one click. Same staff, half the data entry, fewer errors.',
+        heading: 'An illustrative example',
+        body: 'Illustrative scenario, not a client case: a small rental business has a dispatcher copying details from emails into a booking system dozens of times a day. An agent can draft the entry from the email while the dispatcher confirms with one click. Real results vary, and we measure them before and after.',
       },
     ],
     deliverables: [

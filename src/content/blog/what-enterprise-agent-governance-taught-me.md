@@ -1,5 +1,5 @@
 ---
-title: 'What Running Enterprise Agent Governance Taught Me About SMB AI'
+title: 'What Enterprise Agent Governance Can Teach SMBs'
 description: 'Large companies build review boards before letting a single agent near production. Small businesses cannot — and mostly should not. Here is what to steal from the enterprise playbook, and what to skip.'
 pubDate: 2026-11-02
 tags: ['governance', 'agentic-ai', 'lessons-learned']
@@ -8,7 +8,7 @@ draft: true
 
 Every large company building an AI agent program eventually invents the same machine: an intake
 process, a naming standard, a behavior review, a data-access review, and a security and
-compliance gate. I know because I run one — it exists for good reasons.
+compliance gate. It exists for good reasons.
 
 But when I talk to SMB owners, they hear "governance" and picture that machine: committees,
 quarterly reviews, 60-page policies. So they do nothing, which is the one option worse than
