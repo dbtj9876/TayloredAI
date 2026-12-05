@@ -167,7 +167,7 @@ const demo = import.meta.env.PUBLIC_ASSESSMENT_DEMO === '1';
           <div hidden><label>Leave this field blank <input name="website" tabindex="-1" autocomplete="off" /></label></div>
           <p class="quiz-email-note" id="assessment-notice">${demo
             ? 'Preview only. This example address is not sent or saved.'
-            : 'Taylored AI saves your email with your results in a private archive and may follow up about your assessment. Your score appears here, not in your inbox.'}</p>
+            : 'Taylored AI saves your email with your results in a private archive and may follow up about your assessment. Your score appears here, not in your inbox. <a href="../privacy/">Privacy</a>'}</p>
           <div class="quiz-email-actions">
             <button class="btn btn-primary" type="submit">See my results</button>
             <button class="quiz-back" type="button">← Back</button>
