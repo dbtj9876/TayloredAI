@@ -6,6 +6,40 @@ const path = Astro.url.pathname;
 // Relative URL prefix so assets/links work at any depth and on any static host
 const depth = path.replace(/\/index\.html$/, '').replace(/\/+$/, '').split('/').length - 1;
 const prefix = depth === 0 ? './' : '../'.repeat(depth);
+const pageUrl = new URL(path, SITE.url).href;
+const logoUrl = new URL('/logo.png', SITE.url).href;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Organization',
+      '@id': `${SITE.url}/#organization`,
+      name: SITE.name,
+      url: SITE.url,
+      logo: logoUrl,
+      email: SITE.email,
+      description: 'AI consulting for small and mid-sized businesses: governance, agentic AI, process audits, and team education.',
+    },
+    {
+      '@type': 'ProfessionalService',
+      '@id': `${SITE.url}/#service`,
+      name: SITE.name,
+      url: SITE.url,
+      image: logoUrl,
+      email: SITE.email,
+      areaServed: 'US',
+      serviceType: ['AI governance', 'Agentic AI solutions', 'AI process audits', 'AI training and education'],
+      provider: { '@id': `${SITE.url}/#organization` },
+    },
+    {
+      '@type': 'WebSite',
+      '@id': `${SITE.url}/#website`,
+      name: SITE.name,
+      url: SITE.url,
+      publisher: { '@id': `${SITE.url}/#organization` },
+    },
+  ],
+};
 const isActive = (href: string) =>
   href === '/' ? path === '/' || path === '/index.html' : path.startsWith(href);
 const navItems = [
@@ -23,6 +57,16 @@ const navItems = [
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>{title}</title>
   <meta name="description" content={description} />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content={SITE.name} />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content={pageUrl} />
+  <meta property="og:image" content={logoUrl} />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content={title} />
+  <meta name="twitter:description" content={description} />
+  <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
   <link rel="icon" href={`${prefix}logo.png`} />
   <link rel="canonical" href={new URL(path, SITE.url).href} />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
