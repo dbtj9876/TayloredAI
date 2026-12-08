@@ -20,50 +20,50 @@ export interface Service {
 
 export const services: Service[] = [
   {
-    slug: 'governance',
-    tag: 'Govern',
-    title: 'AI Governance',
-    short: 'Practical guardrails that keep you compliant and your data safe — without a 60-page policy nobody reads.',
+    slug: 'audits',
+    tag: 'Assess',
+    title: 'AI Readiness Audit',
+    short: 'A structured sweep of your operations to find where AI saves real hours and dollars — ranked by impact, effort, and risk.',
     intro:
-      'Your team is already using AI — the only question is whether it is safe, consistent, and visible to you. We put lightweight governance in place that protects customer data, sets clear rules your team will actually follow, and gives you a defensible answer when a client or auditor asks "how do you handle AI?"',
+      'You have read the listicle of "50 AI ideas for your business." You do not need 50 ideas — you need to know the two or three worth doing, in what order, and what to skip. An AI Readiness Audit maps how work actually flows through your business and returns a ranked, costed plan you can execute with or without us.',
     sections: [
       {
         heading: 'What we do',
-        body: 'We work with how your business actually runs — not a template policy binder.',
+        body: 'A structured look under the hood, sized for SMB budgets.',
         bullets: [
-          'Acceptable-use guidelines written in plain English',
-          'Data-access and privacy guardrails (what can go into AI tools, and what never can)',
-          'Vendor and tool evaluation standards for new AI purchases',
-          'Incident and escalation paths when something goes wrong',
+          'Workflow mapping across sales, delivery, admin, and finance',
+          'Time-and-error analysis: where hours and mistakes actually concentrate',
+          'Impact vs. effort vs. risk prioritization matrix',
+          'Build / buy / skip recommendations for each candidate use case',
         ],
       },
       {
-        heading: 'Why it matters for SMBs',
+        heading: 'The honest part',
         body:
-          'Enterprise governance is built for enterprises — committees, review boards, quarterly audits. You need the same protection at a tenth of the weight. That is exactly what we build: right-sized governance that a 25–100 person company can run without hiring a compliance officer.',
+          'Most audits find that one or two opportunities are genuinely worth pursuing — and several expensive-sounding ones are not. Telling you what to skip is often the most valuable deliverable.',
       },
     ],
     deliverables: [
-      'AI acceptable-use policy (2–3 pages, plain English)',
-      'Data classification quick-reference for AI tools',
-      'Vendor evaluation checklist',
-      'Team briefing session (recorded for future hires)',
+      'Opportunity inventory scored by impact, effort, and risk',
+      '90-day action plan sequenced for quick wins first',
+      'Cost estimates and tool recommendations',
+      'Executive readout for you (and your leadership team, if any)',
     ],
     faq: [
       {
-        q: 'Is this just for companies in regulated industries?',
-        a: 'No. If you handle customer data, financial records, or contracts — which is every business — you have exposure. Most SMB governance engagements take 2–3 weeks.',
+        q: 'How much does it disrupt our operations?',
+        a: 'Minimal — a few interviews, access to some reports, and observation. Most audits complete within two weeks.',
       },
       {
-        q: 'Will this slow my team down?',
-        a: 'It should speed them up. Clear rules remove hesitation — people use AI more, not less, once they know what is allowed.',
+        q: 'What if the audit says we are not ready?',
+        a: 'Then that is the finding, and we will tell you exactly what has to be true first. We would rather lose an engagement than sell you a failure.',
       },
     ],
   },
   {
     slug: 'agents',
     tag: 'Build',
-    title: 'Agentic AI Solutions',
+    title: 'AI Solution Design & Implementation',
     short: 'Agents and automations that handle real work — inbox triage, quoting, reporting — built around how your team already operates.',
     intro:
       'Chatbots answer questions. Agents do work. We build AI agents that complete multi-step tasks in the tools you already use — drafting quotes from your inbox, reconciling invoices, chasing follow-ups, assembling weekly reports — so your team spends its hours on the parts of the business that need a human.',
@@ -101,50 +101,50 @@ export const services: Service[] = [
     ],
   },
   {
-    slug: 'audits',
-    tag: 'Focus',
-    title: 'AI Process Audits',
-    short: 'A structured sweep of your operations to find where AI saves real hours and dollars — ranked by impact, effort, and risk.',
+    slug: 'governance',
+    tag: 'Govern',
+    title: 'AI Governance & Ongoing Support',
+    short: 'Practical guardrails that keep you compliant and your data safe — without a 60-page policy nobody reads.',
     intro:
-      'You have read the listicle of "50 AI ideas for your business." You do not need 50 ideas — you need to know the two or three worth doing, in what order, and what to skip. An AI Process Audit maps how work actually flows through your business and returns a ranked, costed plan you can execute with or without us.',
+      'Your team is already using AI — the only question is whether it is safe, consistent, and visible to you. We put lightweight governance in place that protects customer data, sets clear rules your team will actually follow, and gives you a defensible answer when a client or auditor asks "how do you handle AI?" After setup, ongoing support is available as a monthly support plan.',
     sections: [
       {
         heading: 'What we do',
-        body: 'A structured look under the hood, sized for SMB budgets.',
+        body: 'We work with how your business actually runs — not a template policy binder.',
         bullets: [
-          'Workflow mapping across sales, delivery, admin, and finance',
-          'Time-and-error analysis: where hours and mistakes actually concentrate',
-          'Impact vs. effort vs. risk prioritization matrix',
-          'Build / buy / skip recommendations for each candidate use case',
+          'Acceptable-use guidelines written in plain English',
+          'Data-access and privacy guardrails (what can go into AI tools, and what never can)',
+          'Vendor and tool evaluation standards for new AI purchases',
+          'Incident and escalation paths when something goes wrong',
         ],
       },
       {
-        heading: 'The honest part',
+        heading: 'Why it matters for SMBs',
         body:
-          'Most audits find that one or two opportunities are genuinely worth pursuing — and several expensive-sounding ones are not. Telling you what to skip is often the most valuable deliverable.',
+          'Enterprise governance is built for enterprises — committees, review boards, quarterly audits. You need the same protection at a tenth of the weight. That is exactly what we build: right-sized governance that a 25–100 person company can run without hiring a compliance officer.',
       },
     ],
     deliverables: [
-      'Opportunity inventory scored by impact, effort, and risk',
-      '90-day action plan sequenced for quick wins first',
-      'Cost estimates and tool recommendations',
-      'Executive readout for you (and your leadership team, if any)',
+      'AI acceptable-use policy (2–3 pages, plain English)',
+      'Data classification quick-reference for AI tools',
+      'Vendor evaluation checklist',
+      'Team briefing session (recorded for future hires)',
     ],
     faq: [
       {
-        q: 'How much does it disrupt our operations?',
-        a: 'Minimal — a few interviews, access to some reports, and observation. Most audits complete within two weeks.',
+        q: 'Is this just for companies in regulated industries?',
+        a: 'No. If you handle customer data, financial records, or contracts — which is every business — you have exposure. Most SMB governance engagements take 2–3 weeks.',
       },
       {
-        q: 'What if the audit says we are not ready?',
-        a: 'Then that is the finding, and we will tell you exactly what has to be true first. We would rather lose an engagement than sell you a failure.',
+        q: 'Will this slow my team down?',
+        a: 'It should speed them up. Clear rules remove hesitation — people use AI more, not less, once they know what is allowed.',
       },
     ],
   },
   {
     slug: 'education',
     tag: 'Enable',
-    title: 'AI Education',
+    title: 'AI Training & Adoption',
     short: 'Hands-on training that turns AI skepticism into daily usage — advanced prompting, tool and skill building for real workloads.',
     intro:
       'The best AI strategy fails if the team will not use the tools. We train your people on your actual work — their emails, their reports, their spreadsheets — not generic examples from a webinar. Sessions are practical, fast, and built around your existing tools (with deep expertise across Microsoft Copilot and the broader AI landscape).',

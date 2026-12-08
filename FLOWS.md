@@ -13,8 +13,8 @@
 - /services/private-ai-custom-models/ renders a dedicated branded service page.
 - Copy explicitly covers open-source models, company-data fine-tuning, local hardware, validation, governance, and handover.
 - Distinguish fine-tuning from document retrieval and make privacy/deployment scope conditional.
-- Preserve four pillars, with this offering under Agentic AI Solutions.
-- Link from Home, Services overview, Agentic AI page, and service sidebars.
+- Preserve four pillars, with this offering under AI Solution Design & Implementation.
+- Link from Home, Services overview, AI Solution Design & Implementation page, and service sidebars.
 - New page CTA goes to contact, not the unresolved booking placeholder.
 - Desktop and 375px: no horizontal overflow; FAQ and links work.
 - No external form submission, main-branch push, or production publication during QA.
