@@ -12,6 +12,8 @@ export interface Service {
   tag: string;
   title: string;
   short: string;
+  metaTitle?: string;
+  metaDescription?: string;
   intro: string;
   sections: ServiceSection[];
   deliverables: string[];
@@ -105,23 +107,49 @@ export const services: Service[] = [
     tag: 'Govern',
     title: 'AI Governance & Ongoing Support',
     short: 'Practical guardrails that keep you compliant and your data safe — without a 60-page policy nobody reads.',
+    metaTitle: 'AI Governance for Small and Mid-Sized Businesses — Taylored AI',
+    metaDescription:
+      'Practical AI governance for small and mid-sized businesses: plain-English acceptable-use rules, data guardrails, vendor standards, and ongoing support.',
     intro:
-      'Your team is already using AI — the only question is whether it is safe, consistent, and visible to you. We put lightweight governance in place that protects customer data, sets clear rules your team will actually follow, and gives you a defensible answer when a client or auditor asks "how do you handle AI?" After setup, ongoing support is available as a monthly support plan.',
+      'AI governance is the set of simple rules that decide how your team uses AI: which tools are approved, what data can go into them, who checks the output, and what happens when something goes wrong. We build right-sized governance for companies of roughly 20 to 100 people. It protects customer data and gives you a clear answer when a client or auditor asks, \"How do you handle AI?\" It comes without committees or a 60-page policy nobody reads. After setup, ongoing support is available as a monthly support plan.',
     sections: [
       {
-        heading: 'What we do',
-        body: 'We work with how your business actually runs — not a template policy binder.',
+        heading: 'Is your team already using AI without rules?',
+        body: 'Most are. Common signs you need governance now:',
         bullets: [
-          'Acceptable-use guidelines written in plain English',
-          'Data-access and privacy guardrails (what can go into AI tools, and what never can)',
-          'Vendor and tool evaluation standards for new AI purchases',
-          'Incident and escalation paths when something goes wrong',
+          'Staff paste customer or financial information into free AI tools, and nobody has said whether that is allowed.',
+          'Different people use different tools, and nobody can list them.',
+          'A client, insurer, or auditor has asked about your AI practices and you do not have a written answer.',
+          'You want to adopt AI agents or Copilot features but are not sure what is safe to turn on, or off.',
+          'You are buying AI tools with no standard for how to evaluate them.',
         ],
       },
       {
-        heading: 'Why it matters for SMBs',
+        heading: 'What we put in place',
+        body: 'We start from where you are and how your business actually runs, not from a template.',
+        bullets: [
+          'Acceptable-use guidelines — plain-English rules for what your team may and may not do with AI, written so people will follow them.',
+          'Data guardrails — a quick-reference that sorts your information into what can go into AI tools and what never can, and what data connectors can be used.',
+          'Vendor and tool standards — a checklist for evaluating any new AI purchase before you sign.',
+          'Incident and escalation paths — who to tell, and what to do, when AI produces a bad result or exposes something it should not have.',
+          'A team briefing — we walk your people through the rules and record the session so future hires get the same briefing.',
+        ],
+      },
+      {
+        heading: 'Why small businesses need a lighter kind of governance',
         body:
-          'Enterprise governance is built for enterprises — committees, review boards, quarterly audits. You need the same protection at a tenth of the weight. That is exactly what we build: right-sized governance that a 25–100 person company can run without hiring a compliance officer.',
+          'Enterprise governance assumes review boards, quarterly audits, and a compliance team for thousands of employees using tens of thousands of agents. A 20 to 100 person company needs the same protection at a fraction of the weight. We design governance that one owner or office manager can run without hiring a compliance officer.',
+      },
+      {
+        heading: 'How it works',
+        body: 'Most small-business engagements take 2 to 3 weeks, depending on the company and where it is in its AI journey.',
+        bullets: [
+          'Free 30-minute consult — we learn how your team uses AI today and what worries you.',
+          'Review — we look at the tools in use, the data involved, and your client or industry obligations.',
+          'Build — we draft the policy, quick-reference, and vendor checklist with you.',
+          'Brief and hand over — we train your team and hand over documents you own outright.',
+          'Optional ongoing support — a monthly support plan keeps the rules current as tools and risks change.',
+        ],
       },
     ],
     deliverables: [
@@ -132,12 +160,32 @@ export const services: Service[] = [
     ],
     faq: [
       {
+        q: 'What is AI governance?',
+        a: 'AI governance is the set of rules, roles, and checks that control how an organization uses AI. For a small business that means an acceptable-use policy, guidance on which data may go into AI tools, a way to vet new AI vendors, and a plan for when something goes wrong.',
+      },
+      {
+        q: 'Do small businesses really need AI governance?',
+        a: 'If your team uses AI tools and you handle customer data, financial records, or contracts, you have exposure whether or not you have written rules. Governance turns that unmanaged risk into a documented, defensible position.',
+      },
+      {
         q: 'Is this just for companies in regulated industries?',
-        a: 'No. If you handle customer data, financial records, or contracts — which is every business — you have exposure. Most SMB governance engagements take 2–3 weeks.',
+        a: 'No. Regulated industries have more obligations, but any business that handles customer information or your own intellectual property benefits from clear rules.',
       },
       {
         q: 'Will this slow my team down?',
-        a: 'It should speed them up. Clear rules remove hesitation — people use AI more, not less, once they know what is allowed.',
+        a: 'It should speed them up. People use AI more, not less, once they know what is allowed.',
+      },
+      {
+        q: 'How long does it take, and what do we need to provide?',
+        a: 'Most small-business engagements take 2 to 3 weeks, depending on the company and where it is in its AI journey. We need a few conversations with your team and a list of the tools you use or plan to use.',
+      },
+      {
+        q: 'What happens after the policy is written?',
+        a: 'You own the documents. If you want help keeping them current as tools change, we offer a monthly support plan. It is optional.',
+      },
+      {
+        q: 'Does governance cover AI agents and Microsoft Copilot?',
+        a: 'Yes. Agents and copilots can reach your files and email, so we include what they may access and who approves new ones.',
       },
     ],
   },

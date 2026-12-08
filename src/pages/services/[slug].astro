@@ -1,15 +1,46 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { services } from '../../data/services';
-import { BOOKING_URL } from '../../config';
+import { BOOKING_URL, SITE } from '../../config';
 
 export function getStaticPaths() {
   return services.map((s) => ({ params: { slug: s.slug } }));
 }
 const { slug } = Astro.params;
 const service = services.find((s) => s.slug === slug)!;
+const pageUrl = `${SITE.url}/services/${service.slug}/`;
+const extraJsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Service',
+      '@id': `${pageUrl}#service`,
+      name: service.title,
+      description: service.metaDescription ?? service.short,
+      url: pageUrl,
+      areaServed: 'US',
+      provider: { '@id': `${SITE.url}/#organization` },
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: service.faq.map((f) => ({
+        '@type': 'Question',
+        name: f.q,
+        acceptedAnswer: { '@type': 'Answer', text: f.a },
+      })),
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: SITE.url },
+        { '@type': 'ListItem', position: 2, name: 'Services', item: `${SITE.url}/services/` },
+        { '@type': 'ListItem', position: 3, name: service.title, item: pageUrl },
+      ],
+    },
+  ],
+};
 ---
-<Base title={`${service.title} — Taylored AI`} description={service.short}>
+<Base title={service.metaTitle ?? `${service.title} — Taylored AI`} description={service.metaDescription ?? service.short} extraJsonLd={extraJsonLd}>
   <header class="page-hero">
     <div class="wrap">
       <div class="breadcrumb"><a href="../../">Home</a> / <a href="../">Services</a> / {service.title}</div>
