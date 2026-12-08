@@ -26,23 +26,50 @@ export const services: Service[] = [
     tag: 'Assess',
     title: 'AI Readiness Audit',
     short: 'A structured sweep of your operations to find where AI saves real hours and dollars — ranked by impact, effort, and risk.',
+    metaTitle: 'AI Readiness Audit for Small and Mid-Sized Businesses — Taylored AI',
+    metaDescription:
+      'An AI readiness audit for small and mid-sized businesses: we map how work flows, rank the AI opportunities worth doing by impact, effort, and risk, and give you a costed 90-day plan.',
     intro:
-      'You have read the listicle of "50 AI ideas for your business." You do not need 50 ideas — you need to know the two or three worth doing, in what order, and what to skip. An AI Readiness Audit maps how work actually flows through your business and returns a ranked, costed plan you can execute with or without us.',
+      'An AI readiness audit is a structured review of how your business works today, to find where AI would save real time and money and where it would not. We map your workflows, check your data and tools, and return a ranked, costed plan for companies of roughly 20 to 100 people. You will know the two or three opportunities worth doing, in what order, and what to skip. You can run the plan with us or without us.',
     sections: [
       {
-        heading: 'What we do',
-        body: 'A structured look under the hood, sized for SMB budgets.',
+        heading: 'Is an audit the right first step?',
+        body: 'An audit usually fits if:',
         bullets: [
-          'Workflow mapping across sales, delivery, admin, and finance',
-          'Time-and-error analysis: where hours and mistakes actually concentrate',
-          'Impact vs. effort vs. risk prioritization matrix',
-          'Build / buy / skip recommendations for each candidate use case',
+          'You have read plenty of AI ideas but do not know which ones apply to your business.',
+          'Several people have started using AI tools on their own, with mixed results.',
+          'You are about to buy an AI tool, a Copilot license, or consulting help and want to spend in the right order.',
+          'Your data lives in many places (email, spreadsheets, accounting, a CRM) and you are not sure it is ready for AI.',
+          'Leadership wants AI but cannot say what success would look like.',
+        ],
+      },
+      {
+        heading: 'What we do',
+        body: 'We look at how work actually flows through your business, sized for a small-business budget.',
+        bullets: [
+          'Workflow mapping — we trace the work across sales, delivery, admin, and finance.',
+          'Time-and-error analysis — we find where hours and mistakes actually concentrate.',
+          'Data and tool readiness — we check what data each opportunity would need, where it lives, and whether your current tools can support it.',
+          'Prioritization — we score each candidate by impact, effort, and risk.',
+          'Build, buy, or skip — for every candidate we recommend whether to build it, buy a tool, or leave it alone.',
         ],
       },
       {
         heading: 'The honest part',
         body:
-          'Most audits find that one or two opportunities are genuinely worth pursuing — and several expensive-sounding ones are not. Telling you what to skip is often the most valuable deliverable.',
+          'Most audits find that one or two opportunities are genuinely worth pursuing, and several expensive-sounding ones are not. Telling you what to skip is often the most valuable deliverable. If the finding is that you are not ready yet, we tell you what has to be true first.',
+      },
+      {
+        heading: 'How it works',
+        body: 'Most audits complete within about two weeks, depending on the company and where it is in its AI journey.',
+        bullets: [
+          'Free 30-minute consult — we learn what you want from AI and where it hurts today. If you want a head start, the free AI readiness assessment gives you a quick score first.',
+          'NDA — we sign an NDA with you before starting work.',
+          'Discovery — a few interviews, access to some reports, and observation of how the work gets done.',
+          'Analysis — we score the opportunities and test them against your data and tools.',
+          'Readout — we walk you through the ranked plan and answer questions.',
+          'Next steps — you run the plan yourself, with your team, or with us. Governance, solution design, and training are separate services, and we can bundle them when that makes the most sense for you.',
+        ],
       },
     ],
     deliverables: [
@@ -53,12 +80,36 @@ export const services: Service[] = [
     ],
     faq: [
       {
+        q: 'What is an AI readiness audit?',
+        a: 'An AI readiness audit is a structured review of your workflows, data, tools, and team to find where AI will pay off and where it will not. It ends with a ranked, costed plan.',
+      },
+      {
+        q: 'How is an audit different from the free AI readiness assessment?',
+        a: 'The assessment is a quick 12-question score that points you toward your strongest opportunity. The audit goes deeper: we look at your actual workflows, data, and tools and give you a costed plan.',
+      },
+      {
         q: 'How much does it disrupt our operations?',
-        a: 'Minimal — a few interviews, access to some reports, and observation. Most audits complete within two weeks.',
+        a: 'Very little. It takes a few interviews, access to some reports, and some observation of how work is done.',
+      },
+      {
+        q: 'How long does it take?',
+        a: 'Most audits complete within about two weeks, depending on the company and where it is in its AI journey.',
       },
       {
         q: 'What if the audit says we are not ready?',
-        a: 'Then that is the finding, and we will tell you exactly what has to be true first. We would rather lose an engagement than sell you a failure.',
+        a: 'Then that is the finding, and we tell you exactly what has to be true first. We would rather lose an engagement than sell you a failure.',
+      },
+      {
+        q: 'Do we have to hire you to carry out the plan?',
+        a: 'No. The plan is written so you can execute it with or without us.',
+      },
+      {
+        q: 'Does the audit cover Microsoft Copilot and AI agents?',
+        a: 'Yes. If you have or are considering Copilot, or want to know whether an agent could handle a task, we assess it alongside other options.',
+      },
+      {
+        q: 'Will you need access to our sensitive data?',
+        a: 'We sign an NDA before starting work. We begin with process-level information such as interviews, reports, and how the work flows. If a use case needs sensitive data, we agree what we may see and how it is handled before we look.',
       },
     ],
   },
