@@ -315,23 +315,49 @@ export const services: Service[] = [
     tag: 'Enable',
     title: 'AI Training & Adoption',
     short: 'Hands-on training that turns AI skepticism into daily usage — advanced prompting, tool and skill building for real workloads.',
+    metaTitle: 'AI Training and Adoption for Small and Mid-Sized Businesses — Taylored AI',
+    metaDescription:
+      'Hands-on AI training for small and mid-sized businesses: Copilot and AI workshops built on your real work, with follow-up so the habit sticks after the session ends.',
     intro:
-      'The best AI strategy fails if the team will not use the tools. We train your people on your actual work — their emails, their reports, their spreadsheets — not generic examples from a webinar. Sessions are practical, fast, and built around your existing tools (with deep expertise across Microsoft Copilot and the broader AI landscape).',
+      'AI training and adoption is hands-on instruction that helps your team use AI in their daily work, plus the follow-up that makes the habit stick. We train people at companies of roughly 20 to 100 people on their own emails, reports, and spreadsheets, not generic webinar examples. Sessions are practical, fast, and honest about what AI does badly. We have deep expertise in Microsoft Copilot and work across the broader AI landscape.',
     sections: [
       {
-        heading: 'What we do',
-        body: 'Training built around your real work, delivered in half-day sessions your team will not sleep through.',
+        heading: 'Why training alone often does not stick',
+        body: 'A one-off session can introduce a tool. Adoption means that when a familiar task comes up next week, someone knows when to reach for AI, what to ask it, and how to check the result. Common signs your team needs more than another class:',
         bullets: [
-          'Executive briefings: what AI means for your business and industry, no hype',
-          'Advanced prompting workshops — structured techniques for real tasks',
-          'Tool and skill building: custom GPTs, Copilot skills, prompt libraries for your workflows',
-          'Adoption programs that make usage stick after the trainer leaves',
+          'You rolled out Copilot or another AI tool and usage dropped after the first few weeks.',
+          'Some people use AI heavily and others never touch it.',
+          'Staff are unsure what they are allowed to put into AI tools.',
+          'People tried it once, got a poor result, and decided it does not work.',
+          'Leaders want proof that the licenses you pay for are being used.',
+        ],
+      },
+      {
+        heading: 'What we do',
+        body: 'Training built around your real work, delivered in 1 to 4 hour sessions your team will not sleep through.',
+        bullets: [
+          'Executive briefings — what AI means for your business and your industry, with no hype.',
+          'Advanced prompting workshops — structured techniques for real tasks, practiced on your own examples.',
+          'Tool and skill building — custom GPTs, Copilot skills, and prompt libraries for your workflows.',
+          'Adoption programs — role-based practice, short follow-ups, and a named owner on your team so usage does not depend on us.',
         ],
       },
       {
         heading: 'Who it is for',
         body:
-          'Skeptical teams benefit most. Sessions are safe, hands-on, and honest about what AI does badly — which, counterintuitively, is what earns trust and drives adoption.',
+          'This is really for everyone, but skeptical team members benefit more. Sessions are safe, hands-on, and honest about what AI does badly, which, counterintuitively, is what earns trust and drives adoption. They are designed for operational staff and managers, not engineers.',
+      },
+      {
+        heading: 'How it works',
+        body: 'Timelines and group sizes vary widely and depend on your team, your roles, and where you are in your AI journey, so we give you an estimate after the consult. Governance and solution design are separate services, and we can bundle them when that makes the most sense for you.',
+        bullets: [
+          'Free 30-minute consult — we learn what your team does, which tools you have, and what has or has not worked so far.',
+          'NDA — we sign an NDA with you before reviewing your materials or examples.',
+          'Design — we pick one recurring task per role and build the curriculum around it, using examples you approve.',
+          'Train — we run hands-on sessions where everyone practices the task, compares the draft with what they would actually send, and learns how to check the result.',
+          'Follow up (included if you want it) — we come back after people have tried it at work to see what they reused, where they got stuck, and what needs fixing.',
+          'Hand over — you keep the prompt library, recordings, and checkpoints. Optional ongoing support is available as a monthly plan.',
+        ],
       },
     ],
     deliverables: [
@@ -342,13 +368,42 @@ export const services: Service[] = [
     ],
     faq: [
       {
+        q: 'What is AI training and adoption?',
+        a: 'It is hands-on instruction that teaches your team to use AI tools on their real work, plus follow-up that turns a one-time session into a habit.',
+      },
+      {
         q: 'Our team is not technical. Is that a problem?',
-        a: 'No — sessions are designed for operational staff, not engineers. If you can write an email, you can do this.',
+        a: 'No. Sessions are designed for operational staff, not engineers. If you can write an email, you can do this.',
       },
       {
         q: 'Do you train on tools other than Microsoft Copilot?',
-        a: 'Yes. Copilot is a specialty, but we work across the tools your team will actually use — including the free ones.',
+        a: 'Yes. Copilot is a specialty, but we work across the tools your team will actually use, including the free ones.',
+      },
+      {
+        q: 'Why did our earlier AI training not stick?',
+        a: 'Most often the training stopped at a tour of the tool. Adoption usually needs one recurring task per role, practice on a safe example during the session, a follow-up after people have tried it at work, and repetition, because repetition builds the habit.',
+      },
+      {
+        q: 'How do you measure whether training worked?',
+        a: 'Attendance only tells you who showed up. We check whether people used AI again on the task they practiced, whether the draft was useful after review, and what would stop them from using it next time. Post-training checkpoints give you something concrete to look at.',
+      },
+      {
+        q: 'How long are the sessions, and how many people can attend?',
+        a: 'We deliver in 1 to 4 hour sessions. Group size and the number of sessions can vary a lot and depend on your team, roles, and tools, so we plan them with you after the consult.',
+      },
+      {
+        q: 'What if some people are skeptical of AI?',
+        a: 'Skeptics are welcome. We are honest about what AI does badly and show people how to check its work, which is what earns trust.',
+      },
+      {
+        q: 'Will you teach our team what they can and cannot put into AI tools?',
+        a: 'Yes. Sessions include which information is approved for use and what still needs human review, following your governance rules. If you do not have rules yet, our governance service can set them first or alongside the training.',
+      },
+      {
+        q: 'Do we have to keep paying you after the training?',
+        a: 'No. There is no required retainer. If you want ongoing coaching, new roles added, or refreshers, optional monthly support is available.',
       },
     ],
   },
+
 ];
