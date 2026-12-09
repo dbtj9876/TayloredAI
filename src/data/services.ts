@@ -118,38 +118,108 @@ export const services: Service[] = [
     tag: 'Build',
     title: 'AI Solution Design & Implementation',
     short: 'Agents and automations that handle real work — inbox triage, quoting, reporting — built around how your team already operates.',
+    metaTitle: 'AI Agents and Automation for Small and Mid-Sized Businesses — Taylored AI',
+    metaDescription:
+      'AI solution design and implementation for small and mid-sized businesses: agents, automations, and Copilot solutions built around your tools, with your team approving the work.',
     intro:
-      'Chatbots answer questions. Agents do work. We build AI agents that complete multi-step tasks in the tools you already use — drafting quotes from your inbox, reconciling invoices, chasing follow-ups, assembling weekly reports — so your team spends its hours on the parts of the business that need a human.',
+      'AI solution design and implementation means building AI that does real work inside the tools your team already uses. We design and build agents, automations, and Microsoft Copilot solutions for companies of roughly 20 to 100 people, starting from one specific, measurable task rather than a demo looking for a use case. Every workflow uses human-in-the-loop guardrails: agents draft and organize the work, and your team approves before anything goes out. You own the documentation and runbook, and your team can operate it without us.',
     sections: [
       {
-        heading: 'What we do',
-        body: 'Every agent starts from a specific, measurable task — never a demo looking for a use case.',
+        heading: 'How agents differ from chatbots',
+        body: 'Chatbots answer questions. Agents do work. An AI agent completes multi-step tasks across your existing software. Examples of the kind of work an agent can take on:',
         bullets: [
-          'Workflow agents that work across email, your CRM, accounting, and documents',
-          'RAG: let staff (or customers) get instant answers from your own documents and knowledge base',
-          'Custom Copilots and skills tuned to your workflows',
-          'Human-in-the-loop design: agents draft, your team approves',
+          'Drafting a quote or a booking entry from an incoming email',
+          'Reconciling invoices against purchase orders',
+          'Chasing follow-ups on quotes or open requests',
+          'Assembling a weekly report from several sources',
+          'Answering staff questions from your own documents',
+        ],
+      },
+      {
+        heading: 'Is this the right step?',
+        body: 'Building usually makes sense when:',
+        bullets: [
+          'You have a repeatable task that eats hours every week.',
+          'The task follows rules a person could write down.',
+          'The information the task needs already lives in tools you use (such as Outlook, QuickBooks, your CRM, or shared spreadsheets).',
+          'You know what a good result looks like and can measure it.',
+        ],
+      },
+      {
+        heading: 'What we do not build in a first project',
+        body:
+          'To keep risk low and results clear, we do not start with full-company platform replacements, open-ended chatbots without clear rules, or unmonitored agents that send external messages and move money without human review. If you are not sure which tasks fit best, an AI Readiness Audit comes first and ranks them.',
+      },
+      {
+        heading: 'What we build',
+        body: 'Every project starts from one specific task. Typical solutions include:',
+        bullets: [
+          'Workflow agents — agents that read, extract, and route information across email, your CRM, accounting software, and documents.',
+          'Document answers (RAG) — staff or customers get instant, cited answers drawn strictly from your own documents and knowledge base.',
+          'Custom Copilots and skills — Microsoft Copilot, Copilot Studio agents, and Power Automate flows tuned to your specific workflows.',
+          'Multi-source reporting and data prep — automated summaries and status reports pulled from multiple systems into one consistent format.',
+          'Private AI where it fits — if you need AI running on hardware or cloud infrastructure you control, see Private AI & Custom Models below.',
         ],
       },
       {
         heading: 'An illustrative example',
-        body: 'Illustrative scenario, not a client case: a small rental business has a dispatcher copying details from emails into a booking system dozens of times a day. An agent can draft the entry from the email while the dispatcher confirms with one click. Real results vary, and we measure them before and after.',
+        body: 'Illustrative scenario, not a client case: a small rental business has a dispatcher copying details from incoming emails into a booking system dozens of times a day. An agent reads each email, drafts the booking entry, and flags unclear or incomplete messages for manual review instead of guessing. The dispatcher checks the draft and confirms with one click. Real results vary, and we measure the workflow against your baseline during the pilot.',
+      },
+      {
+        heading: 'How it works',
+        body: 'Most focused, single-task builds take a few weeks from kickoff to handover, depending on tool access and complexity. We provide a specific estimate after the consult. Governance and training are separate services, and we can bundle them when that makes the most sense for you.',
+        bullets: [
+          'Free 30-minute consult — we learn which task you want to improve and what a good result looks like.',
+          'NDA — we sign a mutual NDA with you before reviewing your systems or data.',
+          'Design — we define the task, the data it needs, the tools it touches, who approves what, and the metrics used to evaluate success.',
+          'Build and test — we build a working version and test it on real examples alongside your team.',
+          'Pilot — your team uses the agent with human review while we track agreed success metrics against your baseline.',
+          'Handover — we deliver the working solution, runbook, and team training. Optional ongoing support is available as a monthly plan.',
+        ],
       },
     ],
     deliverables: [
-      'Working agent(s) running in your environment',
-      'Documentation and runbook you own outright',
-      'Monitoring so you know it is doing what it should',
+      'Working agent(s) or automation running in your environment',
+      'Complete documentation and a step-by-step runbook',
+      'Activity logs and error alerts so you know the workflow is running as expected',
       'Handover training for your team',
     ],
     faq: [
       {
+        q: 'What is an AI agent?',
+        a: 'An AI agent is software that uses AI to complete a multi-step task—such as reading an email, looking up a record, and drafting a reply—rather than only answering a prompt. Ours are scoped to narrow tasks with human approval built in.',
+      },
+      {
+        q: 'What is the difference between an AI agent and a chatbot?',
+        a: 'A chatbot answers questions in a conversation. An agent takes actions across your tools to finish a task, such as filling in a booking entry, drafting a quote, or compiling a report.',
+      },
+      {
         q: 'Do we need to change our systems?',
-        a: 'Rarely. Agents work best when they meet your tools where they are — Outlook, QuickBooks, your CRM, spreadsheets. Rip-and-replace is almost never the answer.',
+        a: 'Rarely. Agents work best when they meet your existing tools where they are, including Microsoft 365, Outlook, QuickBooks, your CRM, and spreadsheets. Replacing your core software is almost never required.',
       },
       {
         q: 'What about errors or hallucinations?',
-        a: 'Agents are scoped to narrow, verifiable tasks, grounded in your own data, and designed with human checkpoints wherever the cost of a mistake is real.',
+        a: 'We prevent costly mistakes in three ways: scoping agents to narrow, verifiable tasks; grounding answers strictly in your own data; and requiring human approval before high-impact actions happen.',
+      },
+      {
+        q: 'Will you need access to our sensitive data?',
+        a: 'We sign an NDA before starting work and define exact data permissions before we build. The agent only accesses the specific folders, inboxes, or records required for its task, following your governance rules.',
+      },
+      {
+        q: 'Can you build on Microsoft Copilot?',
+        a: 'Yes. Microsoft Copilot, Copilot Studio, and Power Automate are core specialties. We also build with other platforms when they fit your stack better.',
+      },
+      {
+        q: 'How do we know it works?',
+        a: 'We define clear success criteria before building, track those metrics against your pre-build baseline during the pilot, and review edge cases with your team before handover.',
+      },
+      {
+        q: 'Do we own what you build?',
+        a: 'Yes. Once the project is complete, you own the custom configurations, prompts, documentation, and runbook built for your environment (subject to standard third-party platform licensing).',
+      },
+      {
+        q: 'Do we have to keep paying you after it is built?',
+        a: 'No. There is no required retainer. If you want ongoing monitoring, updates, or new tasks added later, optional monthly support is available.',
       },
     ],
   },
